@@ -1,0 +1,51 @@
+Mysz żyroskopowa (HeadMouse)
+Licencja na prywatny użytek niekomercyjny, wersja 1.0
+
+Copyright (c) 2026 michalmaciak89
+https://github.com/michalmaciak89/mysz-zyroskopowa
+
+1. Zakres
+
+Autor udziela osobom fizycznym bezpłatnej, niewyłącznej licencji
+na korzystanie z własnego kodu projektu, skryptu budowania i dokumentacji
+na całym świecie, na czas nieoznaczony, na poniższych warunkach.
+
+2. Dozwolony użytek prywatny
+
+W celu prywatnym i niekomercyjnym możesz pobierać i kopiować materiały,
+analizować i modyfikować kod, kompilować go, wgrywać firmware na płytkę
+i używać zbudowanej myszy. Możesz dostosować ją do własnych potrzeb.
+
+Możesz również bezpłatnie wykonać powyższe czynności dla innej osoby
+fizycznej i przekazać jej tak przygotowaną mysz do jej prywatnego,
+niekomercyjnego użytku. Dotyczy to na przykład pomocy członka rodziny,
+opiekuna lub wolontariusza. Przekaż tej osobie także treść licencji.
+
+3. Zakaz wykorzystania komercyjnego
+
+Licencja nie zezwala na komercyjne korzystanie z materiałów projektu
+ani ich zmodyfikowanych wersji. Zakaz obejmuje w szczególności sprzedaż
+firmware'u, sprzedaż lub odpłatne udostępnianie urządzeń z tym firmware'em,
+płatne usługi jego instalacji lub modyfikacji oraz wykorzystanie go
+w produktach lub usługach komercyjnych.
+
+4. Udostępnianie
+
+Zachowaj informacje o autorze i tę licencję w kopiach materiałów.
+Możesz udostępniać odnośnik do publicznego repozytorium. Licencja
+nie ogranicza uprawnień wynikających z warunków korzystania z GitHuba,
+w tym możliwości przeglądania repozytorium i tworzenia forków w serwisie.
+
+Inne sposoby korzystania, w tym dalsze rozpowszechnianie materiałów
+lub ich zmodyfikowanych wersji poza powyższym zakresem, wymagają
+odrębnej zgody uprawnionego.
+
+5. Zależności i odpowiedzialność
+
+Biblioteki, pakiety obsługi płytki i narzędzia innych autorów podlegają
+własnym licencjom. Niniejsza licencja nie zmienia tych warunków.
+
+Materiały są udostępniane w stanie, w jakim się znajdują, bez gwarancji
+przydatności do konkretnego zastosowania. Powyższe warunki nie ograniczają
+uprawnień przysługujących użytkownikowi na mocy bezwzględnie
+obowiązujących przepisów prawa.

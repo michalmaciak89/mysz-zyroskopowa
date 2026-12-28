@@ -1,6 +1,6 @@
-# Obsługa HeadMouse
+# Using HeadMouse · Obsługa myszy żyroskopowej
 
-[Wróć do listy części, montażu i wgrywania](../README.md) · [English operating guide](README.en.md)
+[English operating guide](README.en.md) · [Wróć do listy części, montażu i wgrywania](../README.pl.md)
 
 ## Jak kliknąć, zatrzymać ruch i przewijać
 
@@ -87,7 +87,7 @@ Jeśli pojawi się `ERR`, przeczytaj przyczynę i wyślij `unlock`, żeby zakoń
 |---|---|
 | Brak portu COM podczas wgrywania | Użyj przewodu z transmisją danych. Zamknij monitor portu, szybko naciśnij RESET dwa razy i odczytaj nowy numer COM. |
 | Mysz jest sparowana, ale kursor się nie porusza | Zwolnij przyciski i poczekaj nieruchomo około dwóch sekund. W `status` szukaj `link=hid`, `calibrated=1`, `armed=1` i `locked=0`. Przy `locked=1` wyślij `unlock`. W trybie `mode=pause` krótko naciśnij B. |
-| Brak autokliku mimo pustych gniazd | Odczytaj `selector`, `jack_a`, `jack_b` i `dwell_paused`. Puste gniazda powinny dać `jack_a=0` i `jack_b=0`. Przy błędnym odczycie wróć do [połączeń D6 i D7](../README.md#połączenia). Przy `dwell_paused=1` powtórz gest pauzy. |
+| Brak autokliku mimo pustych gniazd | Odczytaj `selector`, `jack_a`, `jack_b` i `dwell_paused`. Puste gniazda powinny dać `jack_a=0` i `jack_b=0`. Przy błędnym odczycie wróć do [połączeń D6 i D7](../README.pl.md#połączenia). Przy `dwell_paused=1` powtórz gest pauzy. |
 | Kursor dryfuje lub przesuwa się w złą stronę | Ustabilizuj mocowanie, wybierz właściwą stronę noszenia i wyślij `calibrate`. |
 | Windows nie pokazuje poziomu baterii | Po starcie z USB usługa Bluetooth Battery Service pozostaje wyłączona do następnego uruchomienia. W `status` wartość `battery_pct=-1` oznacza brak wiarygodnego odczytu. |
 | Chcę sparować inny komputer | Mysz pamięta pierwsze parowanie. Tylko jeśli chcesz je usunąć, wyślij przez USB `lock`, a następnie `forget`. Po restarcie usuń stary wpis HeadMouse w systemie i dodaj urządzenie ponownie. |

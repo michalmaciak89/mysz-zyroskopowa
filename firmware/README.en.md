@@ -1,6 +1,6 @@
-# Using HeadMouse 0.9.0
+# Using HeadMouse 0.9.0 · Obsługa myszy żyroskopowej
 
-[Polski](README.md) · [Parts, wiring and flashing](../README.en.md)
+[Parts, wiring and flashing](../README.en.md) · [Po polsku](README.md)
 
 After each Bluetooth connection, release both switches and keep your head still in a comfortable position for about two seconds. HeadMouse uses that position as the centre.
 

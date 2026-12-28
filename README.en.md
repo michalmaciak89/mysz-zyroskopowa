@@ -1,8 +1,8 @@
-# HeadMouse · A Bluetooth mouse controlled by head movement
+# HeadMouse · Mysz żyroskopowa
 
-[Polski](README.md) · [Download source](https://github.com/michalmaciak89/mysz-zyroskopowa/archive/refs/heads/main.zip) · [Using HeadMouse](firmware/README.en.md) · [Firmware architecture](docs/ARCHITECTURE.md) · [License](LICENSE)
+[Project overview](README.md) · [Po polsku](README.pl.md) · [Download source](https://github.com/michalmaciak89/mysz-zyroskopowa/archive/refs/heads/main.zip) · [Using HeadMouse](firmware/README.en.md) · [Firmware architecture](docs/ARCHITECTURE.md) · [License](LICENSE)
 
-Turn your head to move the pointer left or right. Look up or down to move it vertically. Hold the pointer still to click. If you prefer physical controls, plug in one or two adaptive switches.
+**HeadMouse is a Bluetooth mouse controlled by head movement.** Turn your head to move the pointer left or right. Look up or down to move it vertically. Hold the pointer still to click. If you prefer physical controls, plug in one or two adaptive switches.
 
 This repository contains **HeadMouse firmware 0.9.0** for the **Seeed Studio XIAO nRF52840 Sense**. The computer sees a Bluetooth LE HID mouse. Once it is paired, basic pointing and clicking work without a desktop application. USB provides power, programming and configuration. Mouse input travels over Bluetooth.
 

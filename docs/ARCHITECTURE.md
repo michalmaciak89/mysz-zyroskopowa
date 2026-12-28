@@ -1,6 +1,8 @@
-# Od ruchu głowy do kliknięcia · How HeadMouse works
+# How HeadMouse works · Od ruchu głowy do kliknięcia
 
-[Instrukcja po polsku](../README.md) · [English guide](../README.en.md) · [Kod urządzenia / Firmware](../firmware/HeadMouse)
+[English guide](../README.en.md) · [Instrukcja po polsku](../README.pl.md) · [Firmware / Kod urządzenia](../firmware/HeadMouse)
+
+The sensor measures head movement. After calibration, the firmware translates movement into pointer updates. AUTO turns a pause into a click. JACK uses physical switches. The board sends mouse reports over Bluetooth LE.
 
 Czujnik mierzy ruch głowy. Po połączeniu urządzenie ustala pozycję neutralną, a potem przelicza ruch na przesunięcie wskaźnika. Gdy wskaźnik się zatrzyma, tryb AUTO może wysłać kliknięcie. W trybie JACK kliknięcia pochodzą z przycisków. Komputer otrzymuje zwykłe polecenia myszy przez Bluetooth.
 
@@ -18,9 +20,7 @@ flowchart TD
     radio --> computer["Komputer / Computer"]
 ```
 
-The sensor measures head movement. After calibration, the firmware translates movement into pointer updates. AUTO turns a pause into a click. JACK uses physical switches. The board sends mouse reports over Bluetooth LE.
-
-## Gdzie szukać w kodzie · Code map
+## Code map · Gdzie szukać w kodzie
 
 | Czynność / Task | Pliki / Files |
 | --- | --- |

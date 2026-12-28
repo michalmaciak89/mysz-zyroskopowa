@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Michał Maciak (pirAACi)
+// SPDX-License-Identifier: MPL-2.0
 #include "ClickActions.h"
 #include <string.h>
 

@@ -1,5 +1,7 @@
 # Mysz żyroskopowa
 
+[English guide](README.en.md) · [Obsługa po polsku](firmware/README.md) · [Zgłoś problem](https://github.com/michalmaciak89/mysz-zyroskopowa/issues/new/choose)
+
 **HeadMouse** pozwala sterować kursorem za pomocą ruchów głowy. Obrót głowy przesuwa wskaźnik w bok, a pochylenie w górę lub w dół przesuwa go w pionie. Osoba, która nie korzysta z przycisków, może kliknąć, zatrzymując kursor nad wybranym miejscem. Do płytki można też podłączyć jeden lub dwa przyciski dostępności.
 
 Mysz jest częścią większego projektu rozwijanego w ramach platformy **[piraaci.pl](https://piraaci.pl)**, która pomaga osobom z niepełnosprawnościami pokonywać bariery w codziennym korzystaniu z technologii.
@@ -8,8 +10,8 @@ To repozytorium zawiera **firmware HeadMouse 0.9.0** dla płytki **Seeed Studio 
 
 [Pobierz źródła ZIP](https://github.com/michalmaciak89/mysz-zyroskopowa/archive/refs/heads/main.zip) · [Lista części](#lista-części) · [Połączenia](#połączenia) · [Wgrywanie](#wgrywanie-firmwareu) · [Obsługa i rozwiązywanie problemów](firmware/README.md) · [Licencja](LICENSE)
 
-> **Warunki użycia**  
-> Możesz zbudować i dopasować mysz na własny użytek lub bezpłatnie pomóc w tym innej osobie. Obowiązuje [licencja na prywatny użytek niekomercyjny](LICENSE). Sprzedaż urządzeń z tym firmware’em i inne zastosowania komercyjne są zabronione.
+> **Autor oryginału — Michał Maciak (pirAACi)**  
+> Możesz zbudować mysz, dostosować ją do własnych potrzeb, pomagać innym i sprzedawać urządzenia na warunkach [Mozilla Public License 2.0](LICENSE). Jeśli przekazujesz urządzenie z tym programem, zapewnij odbiorcy dostęp do kodu plików objętych licencją wraz ze swoimi zmianami. Zachowaj informacje o autorstwie i licencji. [Jak przesłać poprawkę autorowi](CONTRIBUTING.md)
 
 ## Lista części
 
@@ -118,3 +120,19 @@ Poczekaj na zakończenie przesyłania i ponowne uruchomienie płytki. Nie odłą
 5. Po włożeniu wtyku przycisku mysz domyślnie przechodzi w tryb **JACK** i wyłącza autoklik. Przycisk A klika, a jego przytrzymanie pozwala przeciągać.
 
 [Przejdź do instrukcji obsługi](firmware/README.md), aby zmienić czas autokliku, ustawić pauzę, ponownie wyznaczyć pozycję neutralną lub sparować mysz z innym komputerem.
+
+## Jak działa HeadMouse
+
+Ruch głowy wpływa na położenie kursora, a o kliknięciu decyduje zatrzymanie wskaźnika lub użycie przycisku. [Schemat działania programu](docs/ARCHITECTURE.md) pokazuje, gdzie kod odczytuje czujnik, ustala środek, rozpoznaje gesty i wysyła polecenia przez Bluetooth.
+
+[Zgłoś problem lub barierę w obsłudze](https://github.com/michalmaciak89/mysz-zyroskopowa/issues/new/choose). Wystarczy opisać czynność, tryb klikania i zachowanie kursora. Nie podawaj informacji o zdrowiu ani danych osobowych.
+
+Zobacz też [Radar Dźwięków 360](https://github.com/michalmaciak89/radar-dzwiekow-360), drugi projekt [pirAACi](https://piraaci.pl/), który pokazuje kierunki dźwięków w grach.
+
+## Autor i licencja
+
+Copyright © 2026 Michał Maciak (pirAACi) · [@michalmaciak89](https://github.com/michalmaciak89)
+
+[MPL-2.0](LICENSE) obejmuje własny kod urządzenia, skrypt budowania i dokumentację w tej wersji repozytorium. Zewnętrzne [biblioteki i narzędzia](docs/ARCHITECTURE.md#dependencies) mają własne licencje.
+
+Jeśli udało Ci się ułatwić obsługę myszy lub poprawić instrukcję, proszę, [prześlij mi poprawkę](CONTRIBUTING.md). Dzięki temu inni użytkownicy też będą mogli z niej skorzystać. Przesłanie zmian do tego repozytorium jest dobrowolne.

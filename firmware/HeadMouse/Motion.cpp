@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Michał Maciak (pirAACi)
+// SPDX-License-Identifier: MPL-2.0
 #include "Motion.h"
 #include "Settings.h"
 #include <cstdlib>

@@ -1,6 +1,6 @@
 # Obsługa HeadMouse
 
-[Wróć do listy części, montażu i wgrywania](../README.md)
+[Wróć do listy części, montażu i wgrywania](../README.md) · [English operating guide](README.en.md)
 
 ## Jak kliknąć, zatrzymać ruch i przewijać
 
